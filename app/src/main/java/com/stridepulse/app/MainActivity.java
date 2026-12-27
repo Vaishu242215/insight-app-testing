@@ -52,7 +52,7 @@ public class MainActivity extends AppCompatActivity {
     }
 
     private void handleVetInstant(android.content.Intent intent) {
-        if (com.stridepulse.app.vetinstant.VetInstant.handleReturn(this, intent.getData())) {
+        if (com.stridepulse.app.vetinstant.VetInstant.handleReturn(this, intent)) {
             bottomNav.setSelectedItemId(R.id.nav_profile);
         }
     }

@@ -18,7 +18,10 @@ class Handler(BaseHTTPRequestHandler):
         except (ValueError, KeyError, TypeError):
             return self.reply(400)
         if event not in seen:
-            cards[pet] = card
+            if card.get("event_type") == "connection.revoked":
+                cards.pop(pet, None)
+            else:
+                cards[pet] = card
             seen.add(event)
         self.reply(200)
 

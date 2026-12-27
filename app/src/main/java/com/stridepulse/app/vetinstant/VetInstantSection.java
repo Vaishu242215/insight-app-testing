@@ -22,17 +22,22 @@ public final class VetInstantSection {
         Context c = box.getContext();
         box.removeAllViews();
         text(box, "URINE WELLNESS · VETINSTANT");
-        if (!VetInstant.prefs(c).getBoolean("linked", false)) {
+        boolean linked = VetInstant.prefs(c).getBoolean("linked", false);
+        boolean preview = VetInstant.prefs(c).getBoolean("preview", false);
+        String raw = VetInstant.prefs(c).getString("card", null);
+        if (!linked && !preview) {
             button(box, "Connect VetInstant", () -> VetInstant.connect(c));
             button(box, "Preview with sample data", () -> {
-                VetInstant.prefs(c).edit().putBoolean("linked", true).apply();
+                VetInstant.prefs(c).edit().putBoolean("preview", true).apply();
                 render(box);
             });
             return;
         }
         try (InputStream in = c.getAssets().open("vetinstant_sample.json")) {
-            JSONObject j = new JSONObject(new Scanner(in, "UTF-8").useDelimiter("\\A").next());
-            text(box, "SAMPLE DATA · " + j.optString("pet_name") + "\n"
+            JSONObject j = new JSONObject(raw != null ? raw
+                    : new Scanner(in, "UTF-8").useDelimiter("\\A").next());
+            if (linked && raw == null) throw new IllegalStateException("no result");
+            text(box, (raw == null ? "SAMPLE DATA · " : "FROM VETINSTANT · ") + j.optString("pet_name") + "\n"
                     + j.optString("verdict_title") + "\n" + j.optString("verdict_summary"));
             String tier = j.optString("tier");
             String status = tier.equals("clear") ? "All Clear" : tier.equals("watch") ? "Watch"
@@ -44,7 +49,7 @@ public final class VetInstantSection {
             button(box, "Urinary tract: " + j.optString("tract_state"), () -> detail(c, "Urinary tract",
                     j.optString("tract_line"), j, "blood,nit,leu,ph"));
         } catch (Exception e) {
-            text(box, "Could not load the result.");
+            text(box, linked && raw == null ? "Connected. No result received yet." : "Could not load the result.");
         }
         text(box, DISCLAIMER);
         button(box, "Start Live Urine Test ›", () -> VetInstant.startTest(c));
