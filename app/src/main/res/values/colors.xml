@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Strava-inspired Brand Colors -->
+    <color name="brand_orange">#FC4C02</color>
+    <color name="brand_orange_dark">#E04300</color>
+    <color name="brand_orange_light">#FF7A3D</color>
+    <color name="brand_orange_tint">#FFF1EB</color>
+    <color name="brand_orange_soft">#FFE3D6</color>
+
+    <!-- Surfaces & Neutrals -->
+    <color name="bg_screen">#F5F6F8</color>
+    <color name="bg_card">#FFFFFF</color>
+    <color name="bg_surface_muted">#F0F2F5</color>
+    <color name="divider">#E8EAEE</color>
+    <color name="stroke_subtle">#E4E7EC</color>
+
+    <!-- Typography -->
+    <color name="text_primary">#18181B</color>
+    <color name="text_secondary">#52525B</color>
+    <color name="text_muted">#8A8F98</color>
+    <color name="white">#FFFFFF</color>
+
+    <!-- Health Metric Accents -->
+    <color name="heart_red">#EF4444</color>
+    <color name="heart_red_tint">#FEF2F2</color>
+    <color name="sleep_indigo">#6366F1</color>
+    <color name="sleep_indigo_tint">#EEF2FF</color>
+    <color name="water_blue">#0EA5E9</color>
+    <color name="water_blue_tint">#E0F2FE</color>
+    <color name="recovery_green">#10B981</color>
+    <color name="recovery_green_tint">#ECFDF5</color>
+    <color name="energy_amber">#F59E0B</color>
+    <color name="energy_amber_tint">#FFFBEB</color>
+    <color name="purple_tempo">#8B5CF6</color>
+
+    <!-- HR Zone Colors -->
+    <color name="zone_1">#94A3B8</color>
+    <color name="zone_2">#3B82F6</color>
+    <color name="zone_3">#10B981</color>
+    <color name="zone_4">#F59E0B</color>
+    <color name="zone_5">#EF4444</color>
+
+    <!-- Map Colors -->
+    <color name="map_bg">#EDF2EC</color>
+    <color name="map_park">#D8EAD5</color>
+    <color name="map_water">#CFE8F5</color>
+    <color name="map_road">#FFFFFF</color>
+    <color name="map_grid">#DFE6DE</color>
+
+    <!-- Launcher Icon -->
+    <color name="ic_launcher_background">#FC4C02</color>
+</resources>

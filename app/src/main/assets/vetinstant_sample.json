@@ -1,0 +1,125 @@
+{
+ "schema_version": "vetinstant.partner.powercard.v2",
+ "event_id": "3c1b09e1-7b4d-45e0-9f11-8b2f3a112201",
+ "powered_by": "VetInstant VET-11AC",
+ "vetinstant_user_id": "vi_usr_98412a",
+ "vetinstant_pet_id": "vi_pet_44109b",
+ "partner_user_id": "p_usr_1029",
+ "partner_pet_id": "p_pet_8821",
+ "pet_name": "Bruno",
+ "species": "dog",
+ "recording_id": "REC-20261224-002",
+ "is_demo": false,
+ "captured_at": "2026-12-24T10:45:00.000Z",
+ "synced_time_label": "24 Dec · 4:15 PM",
+ "tier": "vet",
+ "capture_valid": true,
+ "verdict_title": "Check with your vet this week",
+ "verdict_summary": "A blood-related signal and alkaline urine, plus a leukocyte signal, point to the urinary tract.",
+ "recommended_follow_up": "Book a visit this week and bring a fresh first-morning urine sample.",
+ "kidney_state": "Steady",
+ "kidney_line": "Protein and albumin stayed at the lowest step.",
+ "kidney_action": "",
+ "kidney_note": "This screen tracks strip protein, albumin and sample concentration.",
+ "tract_state": "Check Vet",
+ "tract_line": "Together: a blood-related signal, alkaline pH, a leukocyte-esterase signal.",
+ "tract_action": "Arrange a urine check this week.",
+ "tract_note": "This is a urinary-pattern screen. It does not identify an organism, and a negative strip never cancels symptoms.",
+ "sugar_state": "Steady",
+ "sugar_line": "No sugar or ketones detected.",
+ "liver_state": "Steady",
+ "liver_line": "No bilirubin signal.",
+ "bladder_state": "Watch",
+ "bladder_line": "pH 8: more alkaline than usual.",
+ "pads": [
+  {
+   "id": "glu",
+   "name": "Glucose",
+   "label": "Neg",
+   "unit": "mg/dl",
+   "severity": "OK",
+   "explain": "No sugar detected."
+  },
+  {
+   "id": "bil",
+   "name": "Bilirubin",
+   "label": "Neg",
+   "unit": "",
+   "severity": "OK",
+   "explain": "No bilirubin signal."
+  },
+  {
+   "id": "ket",
+   "name": "Ketones",
+   "label": "Neg",
+   "unit": "mg/dl",
+   "severity": "OK",
+   "explain": "No ketones detected."
+  },
+  {
+   "id": "sg",
+   "name": "Specific gravity",
+   "label": "1.020",
+   "unit": "",
+   "severity": "INFO",
+   "explain": "Normal urine concentration."
+  },
+  {
+   "id": "blood",
+   "name": "Blood",
+   "label": "Diffuse 50",
+   "unit": "RBC/µL",
+   "severity": "VET",
+   "explain": "Blood-related signal detected."
+  },
+  {
+   "id": "ph",
+   "name": "pH",
+   "label": "8",
+   "unit": "",
+   "severity": "WATCH",
+   "explain": "More alkaline than usual."
+  },
+  {
+   "id": "pro",
+   "name": "Protein",
+   "label": "Neg",
+   "unit": "mg/dl",
+   "severity": "OK",
+   "explain": "Lowest step."
+  },
+  {
+   "id": "mal",
+   "name": "Microalbumin",
+   "label": "10",
+   "unit": "mg/L",
+   "severity": "OK",
+   "explain": "Baseline range."
+  },
+  {
+   "id": "cre",
+   "name": "Creatinine",
+   "label": "100",
+   "unit": "mg/dl",
+   "severity": "OK",
+   "explain": "Supports protein ratio check."
+  },
+  {
+   "id": "nit",
+   "name": "Nitrite",
+   "label": "Neg",
+   "unit": "",
+   "severity": "OK",
+   "explain": "No nitrite signal."
+  },
+  {
+   "id": "leu",
+   "name": "Leukocytes",
+   "label": "+25",
+   "unit": "WBC/µL",
+   "severity": "WATCH",
+   "explain": "Leukocyte-esterase signal."
+  }
+ ],
+ "vetinstant_deep_link": "https://app.vetinstant.com/urine/test?partner_id=partner_app&vetinstant_pet_id=vi_pet_44109b"
+}

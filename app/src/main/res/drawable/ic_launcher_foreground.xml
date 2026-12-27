@@ -1,0 +1,13 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Strava-style dynamic pulse / mountain peak stride mark -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M24,66 L41,38 L52,58 L63,32 L76,66 L67,66 L62,51 L52,72 L41,51 L33,66 Z" />
+    <path
+        android:fillColor="#FFE3D6"
+        android:pathData="M34,76 L74,76 C75.7,76 77,77.3 77,79 C77,80.7 75.7,82 74,82 L34,82 C32.3,82 31,80.7 31,79 C31,77.3 32.3,76 34,76 Z" />
+</vector>
